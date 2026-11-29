@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T08:00:08.047278+00:00",
+ "updatedAt": "2026-11-29T13:37:26.032227+00:00",
  "baseline": {
   "mercadona": "2026-11-07",
   "consum": "2026-11-07",
@@ -14,10 +14,10 @@
    "color": "#00A650",
    "web": "https://tienda.mercadona.es",
    "status": "ok",
-   "count": 4418,
-   "updatedAt": "2026-11-28T13:20:37.097225+00:00",
-   "checkedAt": "2026-11-28T13:20:37.097225+00:00",
-   "seconds": 965.2
+   "count": 4420,
+   "updatedAt": "2026-11-29T13:37:26.032227+00:00",
+   "checkedAt": "2026-11-29T13:37:26.032227+00:00",
+   "seconds": 1054.2
   },
   {
    "id": "consum",
@@ -26,9 +26,9 @@
    "web": "https://tienda.consum.es",
    "status": "ok",
    "count": 9499,
-   "updatedAt": "2026-11-28T13:20:37.097225+00:00",
-   "checkedAt": "2026-11-28T13:20:37.097225+00:00",
-   "seconds": 158.1
+   "updatedAt": "2026-11-29T13:37:26.032227+00:00",
+   "checkedAt": "2026-11-29T13:37:26.032227+00:00",
+   "seconds": 129.4
   },
   {
    "id": "eroski",
@@ -48,9 +48,9 @@
    "web": "https://www.lidl.es",
    "status": "ok",
    "count": 229,
-   "updatedAt": "2026-11-28T13:20:37.097225+00:00",
-   "checkedAt": "2026-11-28T13:20:37.097225+00:00",
-   "seconds": 324.3
+   "updatedAt": "2026-11-29T13:37:26.032227+00:00",
+   "checkedAt": "2026-11-29T13:37:26.032227+00:00",
+   "seconds": 304.9
   }
  ],
  "categories": [
