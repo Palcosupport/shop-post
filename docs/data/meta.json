@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T13:45:29.950655+00:00",
+ "updatedAt": "2026-12-07T08:00:04.961999+00:00",
  "baseline": {
   "mercadona": "2026-11-07",
   "consum": "2026-11-07",
@@ -37,9 +37,9 @@
    "web": "https://supermercado.eroski.es",
    "status": "ok",
    "count": 24687,
-   "updatedAt": "2026-12-06T08:00:05.688043+00:00",
-   "checkedAt": "2026-12-06T08:00:05.688043+00:00",
-   "seconds": 6874.6
+   "updatedAt": "2026-12-07T08:00:04.961999+00:00",
+   "checkedAt": "2026-12-07T08:00:04.961999+00:00",
+   "seconds": 5659.9
   },
   {
    "id": "lidl",
