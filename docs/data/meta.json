@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T08:00:06.141532+00:00",
+ "updatedAt": "2026-12-27T11:18:00.122465+00:00",
  "baseline": {
   "mercadona": "2026-11-07",
   "consum": "2026-11-07",
@@ -14,21 +14,22 @@
    "color": "#00A650",
    "web": "https://tienda.mercadona.es",
    "status": "ok",
-   "count": 4417,
-   "updatedAt": "2026-12-26T11:08:43.800970+00:00",
-   "checkedAt": "2026-12-26T11:08:43.800970+00:00",
-   "seconds": 1000.5
+   "count": 4415,
+   "updatedAt": "2026-12-27T11:18:00.122465+00:00",
+   "checkedAt": "2026-12-27T11:18:00.122465+00:00",
+   "seconds": 990.1
   },
   {
    "id": "consum",
    "name": "Consum",
    "color": "#FF6A13",
    "web": "https://tienda.consum.es",
-   "status": "ok",
+   "status": "error",
    "count": 9354,
    "updatedAt": "2026-12-26T11:08:43.800970+00:00",
-   "checkedAt": "2026-12-26T11:08:43.800970+00:00",
-   "seconds": 114.7
+   "checkedAt": "2026-12-27T11:18:00.122465+00:00",
+   "seconds": 114.7,
+   "error": "GET failed https://tienda.consum.es/api/rest/V1.0/catalog/product?limit=100&offset=1400&orderById=5&showRecommendations=false: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "id": "eroski",
@@ -48,9 +49,9 @@
    "web": "https://www.lidl.es",
    "status": "ok",
    "count": 274,
-   "updatedAt": "2026-12-26T11:08:43.800970+00:00",
-   "checkedAt": "2026-12-26T11:08:43.800970+00:00",
-   "seconds": 284.1
+   "updatedAt": "2026-12-27T11:18:00.122465+00:00",
+   "checkedAt": "2026-12-27T11:18:00.122465+00:00",
+   "seconds": 387.9
   }
  ],
  "categories": [
