@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T11:18:00.122465+00:00",
+ "updatedAt": "2026-12-28T08:00:04.755776+00:00",
  "baseline": {
   "mercadona": "2026-11-07",
   "consum": "2026-11-07",
@@ -37,10 +37,10 @@
    "color": "#E30613",
    "web": "https://supermercado.eroski.es",
    "status": "ok",
-   "count": 22985,
-   "updatedAt": "2026-12-27T08:00:06.141532+00:00",
-   "checkedAt": "2026-12-27T08:00:06.141532+00:00",
-   "seconds": 3969.4
+   "count": 22870,
+   "updatedAt": "2026-12-28T08:00:04.755776+00:00",
+   "checkedAt": "2026-12-28T08:00:04.755776+00:00",
+   "seconds": 7006.1
   },
   {
    "id": "lidl",
