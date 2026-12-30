@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T12:52:21.593419+00:00",
+ "updatedAt": "2026-12-30T08:00:05.468183+00:00",
  "baseline": {
   "mercadona": "2026-11-07",
   "consum": "2026-11-07",
@@ -35,12 +35,11 @@
    "name": "Eroski",
    "color": "#E30613",
    "web": "https://supermercado.eroski.es",
-   "status": "error",
-   "count": 22870,
-   "updatedAt": "2026-12-28T08:00:04.755776+00:00",
-   "checkedAt": "2026-12-29T08:00:07.311137+00:00",
-   "seconds": 7006.1,
-   "error": "HTTP Error 403: Forbidden"
+   "status": "ok",
+   "count": 22635,
+   "updatedAt": "2026-12-30T08:00:05.468183+00:00",
+   "checkedAt": "2026-12-30T08:00:05.468183+00:00",
+   "seconds": 7703.4
   },
   {
    "id": "lidl",
